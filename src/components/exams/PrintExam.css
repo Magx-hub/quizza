@@ -1,0 +1,102 @@
+@media print {
+
+    /* Hide UI elements marked with .no-print */
+    .no-print {
+        display: none !important;
+    }
+
+    /* Force show the print container */
+    #print-section {
+        display: block !important;
+        position: static;
+        width: 100%;
+        background: white !important;
+        color: black !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Reset body background for printing */
+    body {
+        background-color: white !important;
+        color: black !important;
+    }
+
+    /* Professional Exam Formatting */
+    .exam-header {
+        border-bottom: 2px solid black;
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+        text-align: center;
+    }
+
+    .exam-title {
+        font-size: 20pt;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+    }
+
+    .exam-meta {
+        font-size: 11pt;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 1rem;
+    }
+
+    .exam-instructions {
+        border: 1px solid black;
+        padding: 0.75rem;
+        margin-bottom: 1.5rem;
+        font-style: italic;
+        font-size: 10pt;
+    }
+
+    .questions-list {
+        margin-top: 1rem;
+    }
+
+    .question-item {
+        margin-bottom: 1.25rem;
+        page-break-inside: avoid;
+        position: relative;
+    }
+
+    .question-number {
+        font-weight: bold;
+        margin-right: 0.5rem;
+        min-width: 1.5rem;
+        display: inline-block;
+    }
+
+    .question-marks {
+        float: right;
+        font-weight: bold;
+        font-size: 9pt;
+    }
+
+    .options-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+        margin-top: 0.25rem;
+        margin-left: 2rem;
+    }
+
+    .student-info {
+        margin-bottom: 1.5rem;
+        display: flex;
+        gap: 2rem;
+    }
+
+    .underline-field {
+        flex: 1;
+        border-bottom: 1px solid black;
+        height: 1.25rem;
+    }
+}
+
+/* Base style to hide the print section in regular view */
+#print-section {
+    display: none;
+}
